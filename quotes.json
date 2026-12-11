@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "source": "Yahoo股市台灣版（GitHub雲端批次）",
-  "generatedAt": "2026-12-11T16:11:05.822429+00:00",
+  "generatedAt": "2026-12-11T22:48:13.081817+00:00",
   "expected": 7,
   "count": 7,
   "complete": true,
@@ -48,17 +48,17 @@
     },
     "2330.TW": {
       "symbol": "2330.TW",
-      "price": 2110.0,
-      "previousClose": 2120.0,
-      "marketTime": 1796832000,
+      "price": 2010.0,
+      "previousClose": 2110.0,
+      "marketTime": 1796918400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2727.TW": {
       "symbol": "2727.TW",
-      "price": 225.5,
-      "previousClose": 226.5,
-      "marketTime": 1796832000,
+      "price": 222.5,
+      "previousClose": 225.5,
+      "marketTime": 1796918400,
       "currency": "TWD",
       "exchangeName": "TAI"
     }
