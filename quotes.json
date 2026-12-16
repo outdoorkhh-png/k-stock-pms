@@ -1,64 +1,64 @@
 {
   "version": "2.0",
   "source": "Yahoo股市台灣版（GitHub雲端批次）",
-  "generatedAt": "2026-12-15T20:06:06.761835+00:00",
+  "generatedAt": "2026-12-16T01:51:31.444687+00:00",
   "expected": 7,
   "count": 7,
   "complete": true,
   "quotes": {
     "00403A.TW": {
       "symbol": "00403A.TW",
-      "price": 7.44,
-      "previousClose": 7.37,
-      "marketTime": 1797177600,
+      "price": 6.93,
+      "previousClose": 7.44,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "00407A.TW": {
       "symbol": "00407A.TW",
-      "price": 6.73,
-      "previousClose": 6.65,
-      "marketTime": 1797177600,
+      "price": 6.15,
+      "previousClose": 6.73,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "0050.TW": {
       "symbol": "0050.TW",
-      "price": 87.05,
-      "previousClose": 86.15,
-      "marketTime": 1797177600,
+      "price": 82.65,
+      "previousClose": 87.05,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "009816.TW": {
       "symbol": "009816.TW",
-      "price": 12.84,
-      "previousClose": 12.71,
-      "marketTime": 1797177600,
+      "price": 12.18,
+      "previousClose": 12.84,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "00981A.TW": {
       "symbol": "00981A.TW",
-      "price": 19.98,
-      "previousClose": 19.65,
-      "marketTime": 1797177600,
+      "price": 18.13,
+      "previousClose": 19.98,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2330.TW": {
       "symbol": "2330.TW",
-      "price": 2050.0,
-      "previousClose": 2010.0,
-      "marketTime": 1797177600,
+      "price": 1970.0,
+      "previousClose": 2000.0,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2727.TW": {
       "symbol": "2727.TW",
-      "price": 222.5,
-      "previousClose": 222.5,
-      "marketTime": 1797177600,
+      "price": 219.5,
+      "previousClose": 223.0,
+      "marketTime": 1797350400,
       "currency": "TWD",
       "exchangeName": "TAI"
     }
