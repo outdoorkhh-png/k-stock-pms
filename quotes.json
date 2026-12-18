@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "source": "Yahoo股市台灣版（GitHub雲端批次）",
-  "generatedAt": "2026-12-18T06:21:18.197664+00:00",
+  "generatedAt": "2026-12-18T11:55:35.897674+00:00",
   "expected": 7,
   "count": 7,
   "complete": true,
@@ -9,7 +9,7 @@
     "00403A.TW": {
       "symbol": "00403A.TW",
       "price": 7.73,
-      "previousClose": 7.51,
+      "previousClose": 7.89,
       "marketTime": 1797523200,
       "currency": "TWD",
       "exchangeName": "TAI"
@@ -17,7 +17,7 @@
     "00407A.TW": {
       "symbol": "00407A.TW",
       "price": 7.04,
-      "previousClose": 6.8,
+      "previousClose": 7.21,
       "marketTime": 1797523200,
       "currency": "TWD",
       "exchangeName": "TAI"
@@ -25,7 +25,7 @@
     "0050.TW": {
       "symbol": "0050.TW",
       "price": 90.0,
-      "previousClose": 86.5,
+      "previousClose": 89.95,
       "marketTime": 1797523200,
       "currency": "TWD",
       "exchangeName": "TAI"
@@ -33,7 +33,7 @@
     "009816.TW": {
       "symbol": "009816.TW",
       "price": 13.2,
-      "previousClose": 12.75,
+      "previousClose": 13.22,
       "marketTime": 1797523200,
       "currency": "TWD",
       "exchangeName": "TAI"
@@ -41,7 +41,7 @@
     "00981A.TW": {
       "symbol": "00981A.TW",
       "price": 20.75,
-      "previousClose": 20.05,
+      "previousClose": 21.32,
       "marketTime": 1797523200,
       "currency": "TWD",
       "exchangeName": "TAI"
