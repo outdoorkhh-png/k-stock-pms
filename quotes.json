@@ -1,64 +1,64 @@
 {
   "version": "2.0",
   "source": "Yahoo股市台灣版（GitHub雲端批次）",
-  "generatedAt": "2026-12-21T14:05:59.420475+00:00",
+  "generatedAt": "2026-12-22T07:24:10.186729+00:00",
   "expected": 7,
   "count": 7,
   "complete": true,
   "quotes": {
     "00403A.TW": {
       "symbol": "00403A.TW",
-      "price": 7.85,
+      "price": 7.55,
       "previousClose": 7.73,
-      "marketTime": 1797782400,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "00407A.TW": {
       "symbol": "00407A.TW",
-      "price": 7.16,
+      "price": 6.9,
       "previousClose": 7.04,
-      "marketTime": 1797782400,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "0050.TW": {
       "symbol": "0050.TW",
-      "price": 93.15,
+      "price": 90.45,
       "previousClose": 90.0,
-      "marketTime": 1797782400,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "009816.TW": {
       "symbol": "009816.TW",
-      "price": 13.6,
+      "price": 13.23,
       "previousClose": 13.2,
-      "marketTime": 1797782400,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "00981A.TW": {
       "symbol": "00981A.TW",
-      "price": 21.16,
+      "price": 20.05,
       "previousClose": 20.75,
-      "marketTime": 1797782400,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2330.TW": {
       "symbol": "2330.TW",
-      "price": 2195.0,
-      "previousClose": 2125.0,
-      "marketTime": 1797782400,
+      "price": 2145.0,
+      "previousClose": 2195.0,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2727.TW": {
       "symbol": "2727.TW",
       "price": 223.5,
-      "previousClose": 224.5,
-      "marketTime": 1797782400,
+      "previousClose": 223.5,
+      "marketTime": 1797868800,
       "currency": "TWD",
       "exchangeName": "TAI"
     }
