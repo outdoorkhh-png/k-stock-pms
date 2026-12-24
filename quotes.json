@@ -1,64 +1,64 @@
 {
   "version": "2.0",
   "source": "Yahoo股市台灣版（GitHub雲端批次）",
-  "generatedAt": "2026-12-23T13:01:26.502677+00:00",
+  "generatedAt": "2026-12-24T07:10:49.121987+00:00",
   "expected": 7,
   "count": 7,
   "complete": true,
   "quotes": {
     "00403A.TW": {
       "symbol": "00403A.TW",
-      "price": 7.11,
+      "price": 7.36,
       "previousClose": 7.55,
-      "marketTime": 1797955200,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "00407A.TW": {
       "symbol": "00407A.TW",
-      "price": 6.41,
+      "price": 6.62,
       "previousClose": 6.9,
-      "marketTime": 1797955200,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "0050.TW": {
       "symbol": "0050.TW",
-      "price": 87.05,
+      "price": 89.25,
       "previousClose": 90.45,
-      "marketTime": 1797955200,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "009816.TW": {
       "symbol": "009816.TW",
-      "price": 12.75,
+      "price": 13.05,
       "previousClose": 13.23,
-      "marketTime": 1797955200,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "00981A.TW": {
       "symbol": "00981A.TW",
-      "price": 18.65,
+      "price": 19.5,
       "previousClose": 20.05,
-      "marketTime": 1797955200,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2330.TW": {
       "symbol": "2330.TW",
-      "price": 2065.0,
-      "previousClose": 2145.0,
-      "marketTime": 1797955200,
+      "price": 2120.0,
+      "previousClose": 2065.0,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     },
     "2727.TW": {
       "symbol": "2727.TW",
-      "price": 221.5,
-      "previousClose": 223.5,
-      "marketTime": 1797955200,
+      "price": 222.0,
+      "previousClose": 221.5,
+      "marketTime": 1798041600,
       "currency": "TWD",
       "exchangeName": "TAI"
     }
